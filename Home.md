@@ -1,4 +1,4 @@
-# Ads Listing Site
+#Listing Site
 Design and implement a simple site where users publish their home or apartment and visitors can browse and view them.
 ## Required functionalities:
 •	User registration (and optionally user profiles) / login / logout.
